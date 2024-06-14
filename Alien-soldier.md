@@ -1,0 +1,5 @@
+# Неизвестные
+
+| Название       | Обложка                                                                                                         | Картридж                                                                                                       | Код | Дистрибьютор          | Дата и цена   |
+|----------------|---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|-----|-----------------------|---------------|
+| Alien Soldier  | ![Alien Soldier](https://gitflic.ru/project/segamark/sega-genesis-thumbnails/blob/raw?file=Named_BoxArts%2Falien%20solder%20box.jpg) | ![Alien Soldier](https://gitflic.ru/project/segamark/sega-genesis-thumbnails/blob/raw?file=Named_CartArts%2Falien%20soldier%20cart%20001.jpg) | .   | [K&S](https://segaretro.org/K%26S) | 20XX 190р     |
